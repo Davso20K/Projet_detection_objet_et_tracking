@@ -53,7 +53,7 @@ Projet_cnn_apeke/
 ### Notebook
 Pour explorer la méthodologie étape par étape, ouvrez et exécutez le fichier `pipeline_traitement.ipynb`.
 
-### Dashboard Streamlit
+### Dashboard Streamlit (mis en standby)
 Pour lancer l'interface de visualisation :
 ```bash
 streamlit run src/ui/app.py
