@@ -1,0 +1,9 @@
+opencv-python
+tqdm
+tensorflow
+ultralytics
+deep-sort-realtime
+streamlit
+pandas
+plotly
+lapx

@@ -1,0 +1,48 @@
+{
+    "CAMERA_DEBUT_COULOIR_DROIT": {
+        "polygons": [
+            [
+                [
+                    100,
+                    100
+                ],
+                [
+                    200,
+                    100
+                ],
+                [
+                    200,
+                    200
+                ],
+                [
+                    100,
+                    200
+                ]
+            ]
+        ],
+        "name": "Zone Interdite 1"
+    },
+    "CAMERA_HALL_PORTE_ENTREE": {
+        "polygons": [
+            [
+                [
+                    50,
+                    50
+                ],
+                [
+                    300,
+                    50
+                ],
+                [
+                    300,
+                    300
+                ],
+                [
+                    50,
+                    300
+                ]
+            ]
+        ],
+        "name": "Zone Sensible Hall"
+    }
+}

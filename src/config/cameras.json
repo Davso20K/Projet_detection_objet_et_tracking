@@ -1,0 +1,68 @@
+{
+    "CAMERA_DEBUT_COULOIR_DROIT": {
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "location": "Couloir Droit - Debut",
+        "fps": 30
+    },
+    "CAMERA_DEVANTURE_PORTE_ENTREE": {
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "location": "Entree Principale",
+        "fps": 30
+    },
+    "CAMERA_DEVANTURE_SOUS_ARBRE": {
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "location": "Exterieur - Sous Arbre",
+        "fps": 30
+    },
+    "CAMERA_ESCALIER_DEBUT_COULOIR_GAUCHE": {
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "location": "Escalier Gauche",
+        "fps": 30
+    },
+    "CAMERA_FIN_COULOIR_DROIT": {
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "location": "Couloir Droit - Fin",
+        "fps": 30
+    },
+    "CAMERA_FIN_COULOIR_GAUCHE_ETAGE1": {
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "location": "Etage 1 - Couloir Gauche",
+        "fps": 30
+    },
+    "CAMERA_FIN_COULOIR_GAUCHE_REZ_PARTIE_1": {
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "location": "Rez - Couloir Gauche 1",
+        "fps": 30
+    },
+    "CAMERA_FIN_COULOIR_GAUCHE_REZ_PARTIE_2": {
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "location": "Rez - Couloir Gauche 2",
+        "fps": 30
+    },
+    "CAMERA_HALL_PORTE_DROITE": {
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "location": "Hall - Porte Droite",
+        "fps": 30
+    },
+    "CAMERA_HALL_PORTE_ENTREE": {
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "location": "Hall - Entree",
+        "fps": 30
+    },
+    "CAMERA_HALL_PORTE_GAUCHE": {
+        "latitude": 0.0,
+        "longitude": 0.0,
+        "location": "Hall - Porte Gauche",
+        "fps": 30
+    }
+}
