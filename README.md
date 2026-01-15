@@ -2,7 +2,8 @@
 
 ## Informations Générales
 * **Étudiant** : AFOMALE Komi David Frank
-* **UE** : MTH2329 - [Nom de l'UE]
+* **UE** : MTH2329 
+* **Professeur** : M. APEKE
 * **Date** : Janvier 2026
 
 ## Description du Projet
