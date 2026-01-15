@@ -1,4 +1,4 @@
 venv
-data/raw/*
+data/raw/*.mp4
 data/processed/
 output
